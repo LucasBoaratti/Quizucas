@@ -68,6 +68,10 @@ Quizucas/
 |   ├── Perguntas.html
 |   ├── Quiz.html
 |   └── Vitória.html
+├── .env-example # Arquivo de exemplo para a configuração de variáveis de ambiente
+├── composer.json # Arquivo de configuração do Composer
+├── composer.lock # Arquivo gerado pelo Composer para travar as versões das dependências
+├── QuizucasDB.sql # Script SQL para criar o banco de dados e as tabelas do projeto
 ├── QuizucasDB.sql # Script SQL para criar o banco de dados e as tabelas do projeto
 └── README.md # Arquivo de documentação do projeto
 ```
@@ -86,18 +90,28 @@ https://github.com/LucasBoaratti/Quizucas.git
 
 OBS: Certifique que o Git está instalado no seu computador. Caso não esteja, instale aqui: [Git](https://git-scm.com/downloads)
 
-```bash 
+```bash
 git clone https://github.com/LucasBoaratti/Quizucas.git
 ```
 
-4. Após colocar o projeto na pasta htdocs, abra o xampp e ative os servidores do **Apache** e do **MySQL**;
+4. Instale o composer para gerenciar as dependências do PHP: [Composer](https://getcomposer.org/download/);
 
-5. Agora, digite **localhost** na URL do navegador, para abrir a pasta do projeto;
+5. Instale as dependências do projeto (como o `vlucas/phpdotenv`):
 
-6. Agora, encontre a pasta Quizucas, depois vá em Frontend e após isso, o projeto vai abrir. A URL será essa: http://localhost/Quizucas/Frontend/
+```bash
+composer install
+```
 
-7. Abra outra guia e digite **localhost/phpmyadmin** para criar o banco de dados do projeto;
+6. Crie um arquivo .env na raíz do projeto e configure as variáveis de ambiente do banco de dados (veja o exemplo em .env-example);
 
-8. Cole os scripts SQL presentes no arquivo **QuizucasDB.sql** para criar as tabelas e os dados.
+7. Após colocar o projeto na pasta htdocs, abra o xampp e ative os servidores do **Apache** e do **MySQL**;
 
-E pronto! Agora volte ao passo 6 e você poderá jogar os quizzes :D
+8. Agora, digite **localhost** na URL do navegador, para abrir a pasta do projeto;
+
+9. Agora, encontre a pasta Quizucas, depois vá em Frontend e após isso, o projeto vai abrir. A URL será essa: http://localhost/Quizucas/Frontend/
+
+10. Abra outra guia e digite **localhost/phpmyadmin** para criar o banco de dados do projeto;
+
+11. Cole os scripts SQL presentes no arquivo **QuizucasDB.sql** para criar as tabelas e os dados.
+
+E pronto! Agora você poderá jogar os quizzes. Divirta-se!!! :D
